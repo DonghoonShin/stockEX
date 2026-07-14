@@ -1,0 +1,7 @@
+streamlit>=1.59
+pandas>=3.0
+requests>=2.33
+beautifulsoup4>=4.14
+lxml>=6.0
+yfinance>=1.5
+OpenDartReader>=0.2.2
